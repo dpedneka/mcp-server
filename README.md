@@ -14,6 +14,7 @@ This is a basic implementation of a Model Context Protocol (MCP) server using No
 ## Getting Started
 
 1. Install dependencies:
+
    ```bash
    npm install
    ```
@@ -28,6 +29,7 @@ The server will start on port 3000 by default (configurable via PORT environment
 ## API Endpoints
 
 ### Generate Text
+
 ```http
 POST /v1/generate
 Content-Type: application/json
@@ -44,6 +46,7 @@ Content-Type: application/json
 ```
 
 ### Generate Embeddings
+
 ```http
 POST /v1/embeddings
 Content-Type: application/json
@@ -54,6 +57,9 @@ Content-Type: application/json
 ```
 
 ### Health Check
+
 ```http
 GET /health
 ```
+
+$htmlContent = Get-Content -Path "d:\Darshan\test\test.html" -Raw; Invoke-WebRequest -Uri "http://localhost:3000/snapshot" -Method Post -Body $htmlContent -ContentType "text/html"
